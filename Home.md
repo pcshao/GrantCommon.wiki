@@ -4,3 +4,4 @@
 * SpringBoot2.0的配置新特性
 * Swagger2的API文档测试与整理
 * FTPUtil的文件上传
+* SpringBoot整合JavaMailSender
