@@ -5,3 +5,4 @@
 * Swagger2的API文档测试与整理
 * FTPUtil的文件上传
 * SpringBoot整合JavaMailSender
+* 使用TaskExecutor线程池处理邮件发送AOP任务
