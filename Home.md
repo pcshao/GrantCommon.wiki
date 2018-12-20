@@ -6,3 +6,5 @@
 * FTPUtil的文件上传
 * SpringBoot整合JavaMailSender
 * 使用TaskExecutor线程池处理邮件发送AOP任务
+* 前台页面整合layer.js实现可视化前端
+* 前端layer分页-后台PageHelp分页
