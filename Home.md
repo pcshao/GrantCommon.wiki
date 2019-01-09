@@ -9,3 +9,4 @@
 * 前台页面整合layer.js实现可视化前端
 * 前端layer分页-后台PageHelp分页
 * ehCache整合shiro
+* 整合mybatis二级缓存redis
