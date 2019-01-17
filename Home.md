@@ -10,3 +10,4 @@
 * 前端layer分页-后台PageHelp分页
 * ehCache整合shiro
 * 整合mybatis二级缓存redis
+* 使用自定义注解结合aspectJ做邮件发送、日志DB记录切面
