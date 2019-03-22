@@ -11,3 +11,5 @@
 * ehCache整合shiro
 * 整合mybatis二级缓存redis
 * 使用自定义注解结合aspectJ做邮件发送、日志DB记录切面
+* 数据层与计算框架使用hadoop，分布式hdfs与MapReduce计算模型
+* 使用WebSocket推送上传文件进度
